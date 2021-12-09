@@ -1,0 +1,19 @@
+# Secure Procurement Platform
+## - Project Idea
+An E-procurement system or purchasing system allows organizations to automate the process of purchasing goods/services and maintaining inventory. It helps manage all the procurement-related processes, such as Sending purchase requisitions, Generating purchase orders, Selecting and managing vendors, Approving delivered goods/services, Reviewing invoices. Using blockchain to increase security, transparency and accountability.
+## - Features
+- 
+
+## - Frameworks
+- Hyper ledger Fabric
+  - Permission network: Accessibility is based on privileges given by main user.
+  - Authentication: known identities
+  - Access control: role assigned restrictions
+  - Transaction Validations: Carried  out by subset of participants
+  - Confidential transactions: Visibility of transaction is restricted to certain users
+  - Programmable: Chain code that automates the business process; written using javascript
+
+## - Software Requirements
+
+## - Tools
+
