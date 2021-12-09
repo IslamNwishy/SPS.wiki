@@ -17,3 +17,5 @@ An E-procurement system or purchasing system allows organizations to automate th
 
 ## - Tools
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/tools.png)
+## - Workflow
+![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/workflow.png)
