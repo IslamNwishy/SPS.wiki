@@ -16,4 +16,4 @@ An E-procurement system or purchasing system allows organizations to automate th
 ## - Software Requirements
 
 ## - Tools
-![alt text](https://raw.githubusercontent.com/A-m-7/sps/main/screenshots/tools)
+![alt text](https://raw.githubusercontent.com/A-m-7/sps/screenshots/tools)
