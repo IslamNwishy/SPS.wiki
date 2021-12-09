@@ -90,10 +90,12 @@ An E-procurement system or purchasing system allows organizations to automate th
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/workflow.png)
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/workflow2.png)
 ## Membership service provider & certification authority
+We use X509 certificates for everything on the network where nodes, peers, organizations and participants have certificates used for authorization.
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/mem.png)
-## Certification Authority
+###Certification Authority
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/cert.png)
 ## Ledger 
+We have 2 ledgers within each organization; a state ledger for peers and a transaction log for each origination. This ensures transparency since levelDb, that is the database used does not support updates or deleting of any of the logs.
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/ledger.png)
 ## License 
 We can use any Apache License 2.0 licensed software in our commercial products for free.  
