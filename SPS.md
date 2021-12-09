@@ -90,4 +90,5 @@ An E-procurement system or purchasing system allows organizations to automate th
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/workflow.png)
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/workflow2.png)
 ## License 
+We can use any Apache License 2.0 licensed software in our commercial products for free.  
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/license.png)
