@@ -12,8 +12,10 @@ An E-procurement system or purchasing system allows organizations to automate th
   - Transaction Validations: Carried  out by subset of participants
   - Confidential transactions: Visibility of transaction is restricted to certain users
   - Programmable: Chain code that automates the business process; written using javascript
-
-## - Software Requirements
+- Django DB
+  - As a wrapper for the requests to blockchain.
+- Hyper ledger Composer REST server
+  - Used to generate a REST API from a deployed blockchain network.
 
 ## - Tools
 ![alt text](https://raw.githubusercontent.com/islamnwishy/sps/master/screenshots/tools.png)
