@@ -1,6 +1,26 @@
 #  Secure Procurement System
 ## Project Idea
 An E-procurement system or purchasing system allows organizations to automate the process of purchasing goods/services and maintaining inventory. It helps manage all the procurement-related processes, such as Sending purchase requisitions, Generating purchase orders, Selecting and managing vendors, Approving delivered goods/services, Reviewing invoices. Using blockchain to increase security, transparency and accountability.
+## Table of contents
+- [Secure Procurement System](#secure-procurement-system)
+  * [Project Idea](#project-idea)
+  * [Table of contents](#table-of-contents)
+  * [Features & generated SDK](#features---generated-sdk)
+    + [Admin](#admin)
+    + [Offer](#offer)
+    + [Order](#order)
+    + [Order State](#order-state)
+    + [Organization](#organization)
+    + [Organization Department](#organization-department)
+    + [Organization User](#organization-user)
+    + [Seller](#seller)
+    + [Network Methods](#network-methods)
+  * [Frameworks](#frameworks)
+  * [Tools](#tools)
+  * [Workflow](#workflow)
+  * [Membership service provider & certification authority](#membership-service-provider---certification-authority)
+  * [Ledger](#ledger)
+  * [License](#license)
 ## Features & generated SDK 
 ### Admin
    - Set logging level on rest server
